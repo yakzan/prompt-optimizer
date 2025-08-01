@@ -3,7 +3,7 @@
   "displayName": "Prompt Optimizer",
   "description": "Convert loosely formatted markdown prompts into structured XML format optimized for Claude AI",
   "version": "1.0.1",
-  "publisher": "promptoptimizer",
+  "publisher": "datapipe-labs",
   "engines": {
     "vscode": "^1.60.0"
   },
