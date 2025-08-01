@@ -2,6 +2,14 @@
 
 All notable changes to the "Prompt Optimizer" extension will be documented in this file.
 
+## [1.0.1] - 2025-08-01
+
+### Fixed
+- Removed unnecessary single quote escaping in XML output
+- Single quotes (') now remain as-is instead of being converted to `&#39;`
+- Improves readability of generated XML while maintaining proper XML validity
+- Text like "Here's what I need" now stays readable instead of becoming "Here&#39;s what I need"
+
 ## [1.0.0] - 2025-08-01
 
 ### Added
