@@ -1,0 +1,33 @@
+.vscode/**
+.vscode-test/**
+src/**
+.gitignore
+.yarnrc
+vsc-extension-quickstart.md
+**/tsconfig.json
+**/.eslintrc.json
+**/*.map
+.nyc_output
+coverage
+**/*.ts
+**/npm-debug.log
+**/yarn-error.log
+node_modules
+**/.DS_Store
+
+# Python files (not needed for extension)
+**/*.py
+**/*.pyc
+.python-version
+pyproject.toml
+.venv/**
+__pycache__/**
+
+# Claude specific files
+.claude/**
+
+# Keep only compiled output and essential files
+!out/**/*.js
+!package.json
+!README.md
+!CHANGELOG.md
