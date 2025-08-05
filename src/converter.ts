@@ -78,10 +78,15 @@ export class MarkdownToXmlConverter {
         continue;
       }
 
-      // Handle bullet points - they become constraints regardless of current section
+      // Handle bullet points - only become constraints if in constraints section
       if (this.isBulletPoint(line)) {
         const cleanedLine = this.cleanBulletPoint(line);
-        sections.constraints.push(cleanedLine);
+        if (currentSection === 'constraints') {
+          sections.constraints.push(cleanedLine);
+        } else {
+          // Keep bullet points in their current section context
+          sections[currentSection].push(line);
+        }
         continue;
       }
 
