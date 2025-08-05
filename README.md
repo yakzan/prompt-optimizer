@@ -120,7 +120,7 @@ Format: Return working code with docstring
 ### Project Structure
 
 ```
-md2xml/
+prompt-optimizer/
 ├── package.json          # Extension manifest
 ├── tsconfig.json         # TypeScript configuration
 ├── src/
